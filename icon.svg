@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12 7.5H24A5 5 0 0 1 29 12.5V18.5A5 5 0 0 1 24 23.5H17L13 28V23.5H12A5 5 0 0 1 7 18.5V12.5A5 5 0 0 1 12 7.5Z" fill="url(#dsh-plugin-starter-bubble)"/>
+  <rect x="10" y="10.6" width="16" height="2.3" rx="1.15" fill="#FFFFFF"/>
+  <rect x="10" y="14.4" width="10.5" height="2.3" rx="1.15" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="22.8" y="13.9" width="2.2" height="3.3" rx="1.1" fill="#FFFFFF"/>
+  <rect x="10" y="18.2" width="7.5" height="2.3" rx="1.15" fill="#FFFFFF" fill-opacity="0.7"/>
+  <defs>
+    <linearGradient id="dsh-plugin-starter-bubble" x1="8" y1="8" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#66B1FF"/>
+      <stop offset="1" stop-color="#3B5FE0"/>
+    </linearGradient>
+  </defs>
+</svg>

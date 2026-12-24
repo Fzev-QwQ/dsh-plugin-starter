@@ -1,0 +1,5 @@
+# Inserts the plugin's Host row into the profile. The row `name` must match the
+# package name in package.json.
+- insert:
+    - id: dsh-plugin-starter
+      name: 'dsh-plugin-starter'
