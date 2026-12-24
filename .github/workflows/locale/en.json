@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Draft counter (starter)",
+    "description": "Shows the character count of the message draft in the composer dock below the input box, updating as you type. Empty drafts show nothing. A ready-to-fork example of a DeepSeek Harness Web UI plugin."
+  }
+}
